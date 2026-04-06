@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/include -g -std=c++17 -arch arm64 -o CMakeFiles/lab_02.dir/src/main.cpp.o -c /Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/main.cpp",
+  "file": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/main.cpp",
+  "output": "CMakeFiles/lab_02.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/include -g -std=c++17 -arch arm64 -o CMakeFiles/lab_02.dir/src/z1.cpp.o -c /Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z1.cpp",
+  "file": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z1.cpp",
+  "output": "CMakeFiles/lab_02.dir/src/z1.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/include -g -std=c++17 -arch arm64 -o CMakeFiles/lab_02.dir/src/z2.cpp.o -c /Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z2.cpp",
+  "file": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z2.cpp",
+  "output": "CMakeFiles/lab_02.dir/src/z2.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/include -g -std=c++17 -arch arm64 -o CMakeFiles/lab_02.dir/src/z3.cpp.o -c /Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z3.cpp",
+  "file": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z3.cpp",
+  "output": "CMakeFiles/lab_02.dir/src/z3.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/include -g -std=c++17 -arch arm64 -o CMakeFiles/lab_02.dir/src/z4.cpp.o -c /Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z4.cpp",
+  "file": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z4.cpp",
+  "output": "CMakeFiles/lab_02.dir/src/z4.cpp.o"
+},
+{
+  "directory": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin25-g++-15  -I/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/include -g -std=c++17 -arch arm64 -o CMakeFiles/lab_02.dir/src/z5.cpp.o -c /Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z5.cpp",
+  "file": "/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/src/z5.cpp",
+  "output": "CMakeFiles/lab_02.dir/src/z5.cpp.o"
+}
+]

@@ -1,0 +1,3 @@
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build/CMakeFiles/lab_02.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build/CMakeFiles/edit_cache.dir
+/Users/vladik/Documents/tpu_c++/2_semestr/lab_02/build/CMakeFiles/rebuild_cache.dir
